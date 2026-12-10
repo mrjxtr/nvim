@@ -19,7 +19,7 @@ o.scrolloff = 10 -- keep 10 lines below and above cursor
 -- lines
 -- o.cursorlineopt = "both" -- to enable cursor line
 
-opt.colorcolumn = { 80, 88 }
+opt.colorcolumn = { "80", "88" }
 o.autoindent = true
 
 o.wrap = false -- don't wrap lines
